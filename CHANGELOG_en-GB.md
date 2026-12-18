@@ -1,3 +1,6 @@
+# 1.0.11
+- Administration: the amount is now shown below the line item name (was a separate column next to it)
+
 # 1.0.10
 - Administration: the order detail shows the ordered amount below the line item name, e.g. "= 6,00 m (3,50 €/m)", also for existing orders (read from the line item payload); names, documents and mails stay unchanged
 

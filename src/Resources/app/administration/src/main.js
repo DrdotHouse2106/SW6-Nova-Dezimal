@@ -7,7 +7,8 @@
 const fmt = (n, d = 2) => Number(n || 0).toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d });
 
 Shopware.Component.override('sw-order-line-items-grid', {
-    template: `{% block sw_order_line_items_grid_column_payload_options %}{% parent %}<div v-if="novaDezimalText(item)" class="nova-dezimal-admin-amount" style="font-size:12px;font-weight:600;color:#1a7a3c;margin-top:2px">{{ novaDezimalText(item) }}</div>{% endblock %}`,
+    // Eigene Spalte im Flex-Container der Position → Name und Menge in einen Block untereinander packen
+    template: `{% block sw_order_line_items_grid_column_payload_options %}<div style="display:flex;flex-direction:column;min-width:0">{% parent %}<div v-if="novaDezimalText(item)" class="nova-dezimal-admin-amount" style="font-size:12px;font-weight:600;color:#1a7a3c;margin-top:2px;white-space:nowrap">{{ novaDezimalText(item) }}</div></div>{% endblock %}`,
     methods: {
         novaDezimalText(item) {
             const d = item && item.payload && item.payload.novaDezimal;

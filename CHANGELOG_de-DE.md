@@ -1,3 +1,6 @@
+# 1.0.11
+- Administration: Die Menge steht jetzt wirklich unter dem Positionsnamen (stand als eigene Spalte daneben und brach bei langen Namen um)
+
 # 1.0.10
 - Administration: In der Bestellung steht unter dem Positionsnamen die bestellte Menge, z. B. „= 6,00 m (3,50 €/m)“ bzw. bei Platten „= 3 × 1,58 m² = 4,74 m²“. Bisher sah man dort nur „1 x“, weil die Shopware-Menge einer Dezimal-Position immer 1 ist. Gilt auch für schon vorhandene Bestellungen (Wert kommt aus dem Positions-Payload); Namen, Rechnungen und Mails bleiben unverändert
 
