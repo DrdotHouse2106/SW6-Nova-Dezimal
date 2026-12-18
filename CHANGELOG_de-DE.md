@@ -1,3 +1,6 @@
+# 1.0.12
+- 1.0.11 enthielt die Admin-Datei nicht (Anzeige der Menge fehlte) – behoben. Bitte 1.0.11 überspringen
+
 # 1.0.11
 - Administration: Die Menge steht jetzt wirklich unter dem Positionsnamen (stand als eigene Spalte daneben und brach bei langen Namen um)
 

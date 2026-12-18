@@ -1,3 +1,6 @@
+# 1.0.12
+- 1.0.11 was missing the administration file – fixed. Please skip 1.0.11
+
 # 1.0.11
 - Administration: the amount is now shown below the line item name (was a separate column next to it)
 
