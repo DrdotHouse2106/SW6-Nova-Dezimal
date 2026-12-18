@@ -1,3 +1,6 @@
+# 1.0.10
+- Administration: In der Bestellung steht unter dem Positionsnamen die bestellte Menge, z. B. „= 6,00 m (3,50 €/m)“ bzw. bei Platten „= 3 × 1,58 m² = 4,74 m²“. Bisher sah man dort nur „1 x“, weil die Shopware-Menge einer Dezimal-Position immer 1 ist. Gilt auch für schon vorhandene Bestellungen (Wert kommt aus dem Positions-Payload); Namen, Rechnungen und Mails bleiben unverändert
+
 # 1.0.9
 - Sicherheit: Ob eine Warenkorb-Position als Dezimal-Artikel behandelt wird, entscheiden jetzt immer die Artikeleinstellungen. Die Artikeldaten werden dafür auch für Positionen ohne Dezimal-Angaben nachgeladen – wurde der Payload einer schon vorhandenen Position über die Store-API entfernt oder ersetzt, greifen Mindestwert, Höchstwert, Schrittweite und die Angaben für die weclapp-Korrektur trotzdem
 

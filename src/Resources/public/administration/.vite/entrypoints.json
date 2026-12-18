@@ -1,0 +1,23 @@
+{
+  "base": "/bundles/novadezimal/administration/",
+  "entryPoints": {
+    "nova-dezimal": {
+      "css": [],
+      "dynamic": [],
+      "js": [
+        "/bundles/novadezimal/administration/assets/nova-dezimal-90a47308.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

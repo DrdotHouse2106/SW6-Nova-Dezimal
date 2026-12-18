@@ -1,3 +1,6 @@
+# 1.0.10
+- Administration: the order detail shows the ordered amount below the line item name, e.g. "= 6,00 m (3,50 €/m)", also for existing orders (read from the line item payload); names, documents and mails stay unchanged
+
 # 1.0.9
 - Security: whether a cart position is treated as a decimal product is now always decided by the product settings. Product data is loaded for positions without decimal data as well – if the payload of an existing position was removed or replaced via the Store API, minimum, maximum, step and the data for the weclapp correction still apply
 

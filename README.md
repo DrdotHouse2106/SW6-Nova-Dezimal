@@ -20,6 +20,10 @@ English: [README.en.md](README.en.md)
 - Der Grundpreis zeigt weiter den m²-Preis, wenn die Verkaufseinheit (= Fläche) gepflegt ist.
 - Die Stückzahl wird normal gewählt. Darunter steht „2 Stück = 3,00 m²“, und die Gesamtfläche wird an der Position gespeichert.
 
+### Menge in der Administration
+
+In der Bestellung (Administration) steht unter dem Positionsnamen die bestellte Menge, z. B. „= 6,00 m (3,50 €/m)“. Die Shopware-Menge einer Dezimal-Position ist immer 1, die echte Menge steht im Positions-Payload `novaDezimal`.
+
 ### weclapp-Korrektur (optional)
 weclapp übernimmt aus Shopware nur ganze Mengen. Aus „2,35 m²“ wird dort „1 × 46,77 €“, aus 2 Platten werden „2 × Plattenpreis“.
 
